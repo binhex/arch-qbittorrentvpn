@@ -2,6 +2,13 @@
 
 <!-- markdownlint-disable MD033 -->
 
+> [!WARNING]
+> **This image is being retired.** The binhex VPN images are being archived and
+> the images will be removed from the registry three months later. Your existing
+> container keeps running, but it will not be updated again.
+>
+> [Read the archiving announcement for what this means and how to migrate.](https://github.com/binhex/documentation/blob/master/docker/various/ARCHIVE.md)
+
 [qBittorrent](https://www.qbittorrent.org/)
 
 [Privoxy](http://www.privoxy.org/)
